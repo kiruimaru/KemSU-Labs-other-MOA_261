@@ -1,36 +1,46 @@
 #include <iostream>
 #include <string>
+
 using namespace std;
 
-int main() {
-    int n;
+int main()
+{
+    int number;
 
-    cout << "Введите число (0-9999): ";
-    cin >> n;
+    cout << "Введите число от 0 до 9999: ";
+    cin >> number;
 
-    if (n < 0 || n > 9999) {
-        cout << "Число должно быть от 0 до 9999!" << endl;
+    if (number < 0 || number > 9999)
+    {
+        cout << "Число должно быть от 0 до 9999!\n";
         return 1;
     }
 
-    string numStr = to_string(n);
-    while (numStr.length() < 4) {
-        numStr = "0" + numStr;
+    string numberString = to_string(number);
+
+    while (numberString.length() < 4)
+    {
+        numberString = "0" + numberString;
     }
 
     bool isPalindrome = true;
-    int len = numStr.length();
-    for (int i = 0; i < len / 2; i++) {
-        if (numStr[i] != numStr[len - 1 - i]) {
+
+    for (size_t i = 0; i < numberString.length() / 2; ++i)
+    {
+        if (numberString[i] != numberString[numberString.length() - 1 - i])
+        {
             isPalindrome = false;
             break;
         }
     }
 
-    if (isPalindrome) {
-        cout << "Число " << numStr << " является палиндромом" << endl;
-    } else {
-        cout << "Число " << numStr << " не является палиндромом" << endl;
+    if (isPalindrome)
+    {
+        cout << "Число " << numberString << " является палиндромом.\n";
+    }
+    else
+    {
+        cout << "Число " << numberString << " не является палиндромом.\n";
     }
 
     return 0;

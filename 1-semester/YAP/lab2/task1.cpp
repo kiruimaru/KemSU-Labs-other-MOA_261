@@ -1,18 +1,24 @@
 #include <iostream>
+
 using namespace std;
 
-int main() {
-    int num1, num2;
+int main()
+{
+    int firstNumber;
+    int secondNumber;
 
     cout << "Введите первое число: ";
-    cin >> num1;
+    cin >> firstNumber;
     cout << "Введите второе число: ";
-    cin >> num2;
+    cin >> secondNumber;
 
-    if (num1 > 0 && num2 % 2 == 0) {
-        cout << "да" << endl;
-    } else {
-        cout << "нет" << endl;
+    if (firstNumber > 0 && secondNumber % 2 == 0)
+    {
+        cout << "да\n";
+    }
+    else
+    {
+        cout << "нет\n";
     }
 
     return 0;

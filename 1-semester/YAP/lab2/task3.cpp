@@ -1,22 +1,30 @@
 #include <iostream>
+
 using namespace std;
 
-int main() {
+int main()
+{
     int n;
 
     cout << "Введите натуральное число n: ";
     cin >> n;
 
-    if (n < 1) {
-        cout << "Число должно быть больше 0!" << endl;
+    if (n < 1)
+    {
+        cout << "Число должно быть больше 0!\n";
         return 1;
     }
 
-    for (int i = 1; i <= n; i++) {
+    for (int i = 1; i <= n; ++i)
+    {
         cout << i;
-        if (i < n) cout << " ";
-    }
-    cout << endl;
 
+        if (i < n)
+        {
+            cout << " ";
+        }
+    }
+
+    cout << "\n";
     return 0;
 }
