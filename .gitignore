@@ -1,5 +1,28 @@
-# Obsidian configurations 
-.obisidian/
+# Obsidian workspace and plugin settings
+**/.obsidian/
 
-# Obsidian workspace settings
-.obsidian/workspace.json
+# IDE settings
+**/.vscode/
+**/.idea/
+
+# Build directories and compiler outputs
+**/build/
+**/bin/
+**/obj/
+**/Debug/
+**/Release/
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
+*.out
+
+# Generated lab executables
+**/output/*
+1-semester/YAP/lab7/lab7
+
+# OS metadata
+.DS_Store
+Thumbs.db
